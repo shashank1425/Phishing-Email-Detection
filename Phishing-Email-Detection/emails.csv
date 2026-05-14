@@ -1,0 +1,31 @@
+text,label
+"Your account has been suspended click http://fakebank.com to verify",phishing
+"Congratulations you won a free iPhone click here",phishing
+"Urgent login required at http://paypal-secure.com",phishing
+"Reset your password immediately",phishing
+"Claim your lottery prize now",phishing
+"Your bank account needs verification",phishing
+"Free Netflix subscription click now",phishing
+"Security alert login here",phishing
+"Update your payment information immediately",phishing
+"Click here to avoid account closure",phishing
+"Limited time offer claim your reward",phishing
+"You have won $10000 click to receive",phishing
+"Your email password expires today",phishing
+"Verify your identity using this link",phishing
+"Unusual activity detected login now",phishing
+"Meeting scheduled tomorrow at 10am",safe
+"Project report attached kindly review",safe
+"Lunch at 1 PM today?",safe
+"Your Amazon order has been shipped",safe
+"Team meeting postponed to Monday",safe
+"Invoice attached for your review",safe
+"Happy birthday have a great day",safe
+"Can we discuss the assignment tomorrow?",safe
+"Please review the presentation slides",safe
+"The seminar starts at 2 PM",safe
+"Your package will arrive tomorrow",safe
+"Client meeting confirmed for Friday",safe
+"Thank you for your purchase",safe
+"Here are the notes from today's lecture",safe
+"Your interview has been scheduled",safe
